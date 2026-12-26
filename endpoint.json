@@ -1,8 +1,8 @@
 {
-    "api_url": "https://yeqnvm-ip-27-130-116-117.tunnelmole.net/api",
+    "api_url": "https://outside-rough-hope-auditor.trycloudflare.com/api",
     "app_version": "0.3.2",
     "app_url": "https://github.com/TheDigiByte/DigiManager/releases/download/v0.3.2/DigiManager.exe",
     "app_changelog": "- แก้ไขระบบเปิดโปรแกรมพร้อม Windows ให้สำหรับลูกค้าที่ตั้งเปิดไว้\n- ปรับปรุงความปลอดภัยในระบบผู้ใช้งาน ผู้ใช้จำเป็นต้องล็อคอินใหม่หลังจากอัปเดทจากเวอร์ชั่น 0.3.11 → 0.3.2\n- ปรับปรุงระบบล้างแคชเกมให้ใช้งานได้ตรงจุดประสงค์มากขึ้น\n- ในหน้าคลังเกม แก้ไขข้อความจาก \"รีดีม\" → \"เปิดใช้งาน\" เพื่อป้องกันความสับสนระหว่างการรีดีมคีย์ออเดอร์เข้าบัญชี DigiByte กับตัวเกมจริง",
     "github_repo": "TheDigiByte/DigiManager",
-    "updated_at": "2026-12-26 22:04:14"
+    "updated_at": "2026-12-27 02:11:53"
 }
