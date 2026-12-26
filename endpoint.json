@@ -1,5 +1,8 @@
 {
-    "api_url": "https://educational-springer-carries-thriller.trycloudflare.com/api",
+    "api_url": "https://nnljhv-ip-27-130-116-117.tunnelmole.net/api",
     "app_version": "0.3.2",
-    "updated_at": "2026-12-26 01:23:41"
+    "app_url": "https://github.com/TheDigiByte/DigiManager/releases/download/v0.3.2/DigiManager.exe",
+    "app_changelog": "- แก้ไขระบบเปิดโปรแกรมพร้อม Windows ให้สำหรับลูกค้าที่ตั้งเปิดไว้\n- ปรับปรุงความปลอดภัยในระบบผู้ใช้งาน ผู้ใช้จำเป็นต้องล็อคอินใหม่หลังจากอัปเดทจากเวอร์ชั่น 0.3.11 → 0.3.2\n- ปรับปรุงระบบล้างแคชเกมให้ใช้งานได้ตรงจุดประสงค์มากขึ้น\n- ในหน้าคลังเกม แก้ไขข้อความจาก \"รีดีม\" → \"เปิดใช้งาน\" เพื่อป้องกันความสับสนระหว่างการรีดีมคีย์ออเดอร์เข้าบัญชี DigiByte กับตัวเกมจริง",
+    "github_repo": "TheDigiByte/DigiManager",
+    "updated_at": "2026-12-26 14:21:25"
 }
